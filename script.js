@@ -9,7 +9,6 @@ function sendMail(event) {
             alert("Application Sent Successfully!");
             this.reset();
             setTimeout(() => {
-                // Redirect to landing page (index.html) after successful submission
                 window.location.href = "index.html";
             }, 1000);
         })

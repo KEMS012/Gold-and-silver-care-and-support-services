@@ -541,32 +541,101 @@ form textarea:focus {
   opacity: 0.7;
 }
 
-.whatsapp-float {
+/* Professional Social Icons Container */
+.social-icons {
   position: fixed;
-  bottom: 30px;
-  right: 30px;
-  background-color: #25d366;
-  color: #fff;
-  padding: 12px 25px;
-  border-radius: 50px;
+  bottom: 40px;
+  right: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.social-icons a {
+  background: transparent;
+  color: #ffffff;
+  padding: 14px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
   text-decoration: none;
-  font-weight: 600;
-  z-index: 9999;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transition: all 0.3s ease;
+  width: 60px;
+  height: 60px;
+  border: none;
+}
+
+.social-icons a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.social-icons a img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Professional Brand Styling */
+.whatsapp-float {
+  background: #25d366;
 }
 
 .whatsapp-float:hover {
-  background-color: #128c7e;
-  transform: translateY(-5px) scale(1.02);
+  background: #128c7e;
 }
 
-.whatsapp-float img {
-  width: 25px;
-  height: 25px;
+.facebook-float {
+  background: #1877f2;
+}
+
+.facebook-float:hover {
+  background: #166fe5;
+}
+
+.instagram-float {
+  background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .social-icons {
+    bottom: 25px;
+    right: 25px;
+    gap: 10px;
+  }
+  
+  .social-icons a {
+    width: 50px;
+    height: 50px;
+    padding: 12px;
+  }
+  
+  .social-icons a img {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-icons {
+    bottom: 20px;
+    right: 20px;
+    gap: 8px;
+  }
+  
+  .social-icons a {
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+  }
+  
+  .social-icons a img {
+    width: 20px;
+    height: 20px;
+  }
 }
 
 @media (max-width: 1024px) {
